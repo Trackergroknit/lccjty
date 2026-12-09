@@ -1,0 +1,4 @@
+# 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
+  ℹ data-registry.json：71 条登记（字段级校验跑 data-registry/scripts/registry_lint.py，本闸只看在不在/版本/回填）
+
+25 pages checked: 0 error(s), 0 warning(s)
